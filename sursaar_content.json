@@ -1,0 +1,26 @@
+{
+  "lessons": [
+    {
+      "id": "gtr_001",
+      "title": "The G Major Mastery",
+      "instrument": "guitar",
+      "difficulty": "Beginner",
+      "target_bpm": 80,
+      "chord_sequence": ["G", "C", "D", "G"],
+      "ai_focus": "fretboard_placement",
+      "video_url": "https://youtube.com/link_to_tutorial"
+    }
+  ],
+  "songs": [
+    {
+      "title": "O Sanam",
+      "artist": "Lucky Ali",
+      "base_key": "G",
+      "capo_fret": 3,
+      "strumming": "D-DU-UDU",
+      "assets": {
+        "icon": "assets/icons/guitar_icon.svg"
+      }
+    }
+  ]
+}
