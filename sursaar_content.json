@@ -1,26 +1,168 @@
 {
+  "metadata": {
+    "version": "1.2.0",
+    "app_name": "SurSaar AI",
+    "curator": "SurSaar Content Engine",
+    "instruments_supported": ["Guitar", "Piano", "Vocals"]
+  },
   "lessons": [
     {
-      "id": "gtr_001",
-      "title": "The G Major Mastery",
-      "instrument": "guitar",
+      "id": "gtr_lesson_101",
+      "category": "Fundamentals",
+      "title": "The Open Chord Foundation",
       "difficulty": "Beginner",
-      "target_bpm": 80,
-      "chord_sequence": ["G", "C", "D", "G"],
-      "ai_focus": "fretboard_placement",
-      "video_url": "https://youtube.com/link_to_tutorial"
+      "instrument": "Guitar",
+      "ai_config": {
+        "mode": "audio_analysis",
+        "focus": "harmonic_clarity",
+        "required_notes": ["G", "B", "D", "G", "B", "G"],
+        "precision_threshold": 0.85
+      },
+      "content": {
+        "description": "Learn to play the G-Major and C-Major open chords without buzzing strings.",
+        "steps": [
+          "Place middle finger on 3rd fret, 6th string.",
+          "Place index finger on 2nd fret, 5th string.",
+          "Place ring finger on 3rd fret, 1st string."
+        ],
+        "video_id": "tutorial_g_chord_01"
+      }
+    },
+    {
+      "id": "gtr_lesson_201",
+      "category": "Technique",
+      "title": "Bollywood Strumming: The 8-Beat Flow",
+      "difficulty": "Intermediate",
+      "instrument": "Guitar",
+      "ai_config": {
+        "mode": "rhythm_tracking",
+        "focus": "tempo_consistency",
+        "target_bpm": 85,
+        "pattern": "D-X-DU-X-DU"
+      },
+      "content": {
+        "description": "Master the 'Muted Slap' strumming used in songs like 'Kabira' and 'Ilahi'.",
+        "steps": [
+          "Downstroke with the thumb.",
+          "Mute strings with your palm (X).",
+          "Quick Up-Down on the higher strings."
+        ]
+      }
     }
   ],
   "songs": [
     {
+      "id": "s_bolly_001",
       "title": "O Sanam",
       "artist": "Lucky Ali",
-      "base_key": "G",
-      "capo_fret": 3,
-      "strumming": "D-DU-UDU",
-      "assets": {
-        "icon": "assets/icons/guitar_icon.svg"
-      }
+      "movie": "Sunoh",
+      "difficulty": "Beginner",
+      "base_key": "G Major",
+      "capo": 3,
+      "strumming": "D - DU - UDU",
+      "chords": ["G", "Em", "C", "D"],
+      "progression": ["G", "Em", "C", "D"],
+      "ai_ready": true,
+      "tags": ["90s", "Indie Pop", "Classic"]
+    },
+    {
+      "id": "s_bolly_002",
+      "title": "Yaaron",
+      "artist": "KK",
+      "movie": "Pal",
+      "difficulty": "Beginner",
+      "base_key": "E Major",
+      "capo": 0,
+      "strumming": "D - D - UU - D - DU",
+      "chords": ["E", "A", "B", "C#m"],
+      "progression": ["E", "B", "A", "B"],
+      "ai_ready": true,
+      "tags": ["Friendship", "Anthem"]
+    },
+    {
+      "id": "s_bolly_003",
+      "title": "Channa Mereya",
+      "artist": "Arijit Singh",
+      "movie": "Ae Dil Hai Mushkil",
+      "difficulty": "Intermediate",
+      "base_key": "D Major",
+      "capo": 2,
+      "strumming": "D - D - D - DU",
+      "chords": ["D", "G", "Bm", "A"],
+      "progression": ["D", "G", "Bm", "A"],
+      "ai_ready": true,
+      "tags": ["Soulful", "Modern"]
+    },
+    {
+      "id": "s_bolly_004",
+      "title": "Kabira",
+      "artist": "Tochi Raina",
+      "movie": "Yeh Jawaani Hai Deewani",
+      "difficulty": "Easy",
+      "base_key": "D Major",
+      "capo": 0,
+      "strumming": "D - DU - D - DU",
+      "chords": ["D", "G", "A", "Bm"],
+      "progression": ["D", "G", "A", "G"],
+      "ai_ready": true,
+      "tags": ["Folk-Pop", "Wedding"]
+    },
+    {
+      "id": "s_bolly_005",
+      "title": "Tum Hi Ho",
+      "artist": "Arijit Singh",
+      "movie": "Aashiqui 2",
+      "difficulty": "Hard",
+      "base_key": "Fm",
+      "capo": 1,
+      "strumming": "D - DU - UD - DU",
+      "chords": ["Em", "Am", "D", "G", "C"],
+      "progression": ["Em", "Am", "D", "G"],
+      "ai_ready": true,
+      "tags": ["Romantic", "Complex Chords"]
+    },
+    {
+      "id": "s_bolly_006",
+      "title": "Gulabi Aankhen",
+      "artist": "Sanam (Original: Mohd. Rafi)",
+      "movie": "The Train",
+      "difficulty": "Intermediate",
+      "base_key": "Am",
+      "capo": 0,
+      "strumming": "D - DU - UDU",
+      "chords": ["Am", "G", "F", "E"],
+      "progression": ["Am", "G", "F", "E"],
+      "ai_ready": true,
+      "tags": ["Retro", "Upbeat"]
+    },
+    {
+      "id": "s_bolly_007",
+      "title": "Pee Loon",
+      "artist": "Mohit Chauhan",
+      "movie": "Once Upon a Time in Mumbaai",
+      "difficulty": "Intermediate",
+      "base_key": "A Major",
+      "capo": 2,
+      "strumming": "D - DU - UDU",
+      "chords": ["G", "D", "C", "Em"],
+      "progression": ["G", "D", "C", "D"],
+      "ai_ready": true,
+      "tags": ["Sufi", "Romantic"]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_001",
+      "title": "Spider Walk - Speed Drill",
+      "target": "Dexterity",
+      "bpm_range": [60, 120],
+      "instruction": "Play 1-2-3-4 on every string starting from the Low E."
+    },
+    {
+      "id": "ex_002",
+      "title": "Capo Transposition Quiz",
+      "target": "Theory",
+      "instruction": "If base key is G and Capo is on 2nd fret, what is the new key?"
     }
   ]
 }
